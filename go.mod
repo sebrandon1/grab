@@ -5,7 +5,7 @@ go 1.26.0
 toolchain go1.26.11
 
 require (
-	github.com/sebrandon1/go-toolbox v0.1.2
+	github.com/sebrandon1/go-toolbox v0.1.4
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/time v0.16.0
 )
